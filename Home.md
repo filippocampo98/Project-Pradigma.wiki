@@ -1,0 +1,1 @@
+Buona sera Paradigma, a causa della grandezza del file non è stato possibile caricare tutto il file su GitHub, ma attraverso Mega nella cartella Progetto Paradigma che trovate al seguente link: https://mega.nz/folder/uowCAABC 
